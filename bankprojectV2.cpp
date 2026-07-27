@@ -73,7 +73,7 @@ int GetUserChoice(short from , short to){
     {
         cout << "enter your choice [" << from << " - " << to << "]:";
         cin >> choice;
-    } while (choice < 1 || choice > 6);
+    } while (choice < from || choice > to);
     
     return choice;
 }
